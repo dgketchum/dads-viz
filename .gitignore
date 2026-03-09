@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+*.egg-info/
+build/
+dist/
+
+# Manim outputs
+media/
+.partial_movie_files/
+
+# Local artifacts
+assets/*.png
+assets/*.jpg
+assets/*.jpeg
+assets/*.tif
+assets/*.tiff
+assets/*.webp
+data/*.json
+data/*.parquet

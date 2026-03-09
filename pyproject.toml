@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dads-viz"
+version = "0.1.0"
+description = "Manim visualization project for DADS vs RTMA/URMA"
+requires-python = "==3.13.*"
+readme = "README.md"
+
+dependencies = [
+  "manim",
+]
+
+[tool.uv.sources]
+manim = { path = "../manim", editable = true }
+
+[dependency-groups]
+dev = [
+  "ruff>=0.15.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["dads_viz*"]
